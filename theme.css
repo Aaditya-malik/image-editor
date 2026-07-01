@@ -1,0 +1,31 @@
+
+:root{
+  --bg--color: #000000;
+  --primary-text-color:#dad4d4;
+  --button-color:#151515;
+  --button-bgcollor:rgb(221, 27, 27);
+  --task-bgcolor: rgb(34, 33, 33);
+
+  /* padding variables */
+  --padding-nav:15px 30px;
+  --padding-section:15px 30px;
+  --padding-s:5px;
+  --padding-m:10px;
+  --padding-l:15px;
+  --padding-xl:20px;
+  --padding-xxl:30px;
+
+  /* border raddius variables */
+ 
+  --border-radius-s:5px;
+  --border-radius-m:10px;
+  --border-radius-l:15px;
+  --border-radius-xl:20px;
+  --border-radius-xxl:30px;
+
+  --border-color:2px solid rgb(131, 128, 128);
+
+
+
+}
+

@@ -1,0 +1,221 @@
+*{
+    padding:0;
+    margin: 0;
+}
+body,html{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+body{ 
+    width:95.6vw;
+    height:94.7vh;
+    background-color:black;
+    
+}
+main{
+        display: flex;
+       background-color: var(--bg--color);
+       gap:10px;
+       padding:var(--padding-xl);
+       
+
+        width:100%;
+        height:100%;
+} 
+main .left{
+    display: flex;
+    flex-direction: column;
+    width: 65%;
+    gap:15px;
+    border: 2px solid black;
+    padding:var(--padding-xl);
+
+
+}
+ .left .bottom{
+    border:var(--border-color);
+    flex-grow: 1;
+     background-color: var(--task-bgcolor);
+     display: flex;
+     /* flex-direction: column; */
+     justify-content: center;
+     align-items: center;
+     gap:15px;
+     border-radius: var(--border-radius-xxl);
+}
+
+main .left .top{
+    display: flex;
+    /* flex-wrap: wrap; */
+    justify-content: space-evenly;
+    border: var(--border-color);
+    padding:15px;
+    background-color: var(--task-bgcolor);
+     border-radius: var(--border-radius-xxl);
+
+}
+ main .right {
+    width: 32%;
+    display: flex;
+    flex-direction: column;
+      background-color:  var(--task-bgcolor);
+    border:var(--border-color);
+  padding: var(--padding-xl); 
+    border-radius: var(--border-radius-xxl); 
+} 
+main .right .filters{
+
+    width: 100%;
+    /* background-color:  var(--task-bgcolor); 
+    border:var(--border-color); */
+    display: flex;
+    flex-direction: column;
+    
+    
+    padding: var(--padding-xl);
+    /* border-radius: var(--border-radius-xxl); */
+   
+
+     justify-items: center;
+    align-items: center;
+    
+}
+main .right .presets{
+     width: 100%;
+    /* background-color:  var(--task-bgcolor); 
+    border:var(--border-color); */
+    display: flex;
+    /* flex-direction: column; */
+    flex-wrap: wrap;
+    gap:4px;
+    
+    
+    padding: var(--padding-xl);
+    /* border-radius: var(--border-radius-xxl); */
+   
+
+     justify-items: center;
+    align-items: center;
+
+}
+
+
+.btn{
+    padding:var(--padding-l) var(--padding-xxl);
+    background-color: var(--button-color);
+    color:var(--primary-text-color);
+    border:none;
+    outline:none;
+    border-radius: var(--border-radius-xl);
+   
+}
+
+#upload{
+    font-size: large;
+
+}
+#upload:hover{
+     background-color: rgb(79, 77, 77);
+    scale:1.03;
+    transition: all 0.3s cubic-bezier(0.39, 0.575, 0.565, 1);
+
+}
+#download-button{
+    background-color: rgb(19, 116, 19);
+
+    font-size: large;
+}
+#download-button:hover{
+    background-color: rgb(48, 172, 48); 
+    scale:1.03;
+    transition: all 0.3s cubic-bezier(0.39, 0.575, 0.565, 1);
+}
+
+#reset-button{
+     
+     font-size: large;
+     background-color: rgb(126, 38, 38);
+
+}
+#reset-button:hover{
+  
+     background-color: rgb(226, 56, 56);
+    scale:1.03;
+    transition: all 0.3s cubic-bezier(0.39, 0.575, 0.565, 1);
+}
+.left .bottom i{
+    font-size: 110px;
+}
+.left .bottom p {
+    font-size: larger;
+    color: white;
+    border: var(--border-color);
+    border-radius: var(--border-radius-xl);
+    padding:var(--padding-s)
+
+}
+main .bottom .icon-p{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+main .filters .inputField {
+    width:100%;
+    padding: 7px;
+    box-sizing: border-box;
+    margin-left: 25px;
+    position: relative;
+    /* appearance: none; */
+
+   
+}
+  main .filters .inputField input[type="range"]{
+    width: 90%;
+    /* padding:var(--padding-xl); */
+    border-radius: 5%;
+    -webkit-appearance: none;
+    appearance: none;
+    
+}
+main .filters .inputField input[type="range"]::-webkit-slider-thumb{
+    -webkit-appearance: none;
+    background: rgb(220, 86, 86);
+    width:20px;
+    height:20px;
+    border-radius:50%;
+    
+    margin-top:-6px;
+    cursor:pointer;
+}
+main .filters .inputField input[type="range"]::-webkit-slider-runnable-track{
+     height:5px;
+    background:rgb(61, 48, 48);
+    border-radius:10px;
+    
+}
+main .filters h4{
+    color:var(--primary-text-color);
+}
+
+#imageCanvas{
+   /* max-height: 80vh;
+    max-width: 90%; */
+    background-color: antiquewhite;
+     object-fit:contain;
+     /* flex-grow: 1; */
+}
+.sliderValue{
+    position: absolute;
+    top:-28px;
+
+    color:white;
+    background:#222;
+    
+    padding:3px 8px;
+    border-radius:10px;
+
+    font-size:12px;
+
+    transform:translateX(-50%);
+    transition:0.1s;
+}
